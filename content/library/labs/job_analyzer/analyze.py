@@ -7,7 +7,6 @@ import json
 from collections import Counter
 from pathlib import Path
 
-
 SKILL_ALIASES = {
     "需求分析": ["需求分析", "需求调研", "用户研究"],
     "业务流程": ["业务流程", "流程梳理", "业务抽象"],

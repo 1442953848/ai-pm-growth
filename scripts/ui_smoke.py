@@ -2,12 +2,11 @@
 
 from __future__ import annotations
 
-import time
 import os
+import time
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
-
 
 BASE_URL = os.getenv("BASE_URL", "http://127.0.0.1:8787")
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"

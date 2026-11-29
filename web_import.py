@@ -3,14 +3,12 @@
 from __future__ import annotations
 
 import ipaddress
-import os
 import re
 import socket
 from html.parser import HTMLParser
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-
 
 MAX_BYTES = 1_000_000
 TIMEOUT_SECONDS = 12

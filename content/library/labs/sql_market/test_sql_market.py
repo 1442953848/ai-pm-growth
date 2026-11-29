@@ -8,7 +8,6 @@ from pathlib import Path
 from init_db import initialize
 from run_queries import statements
 
-
 ROOT = Path(__file__).resolve().parent
 
 

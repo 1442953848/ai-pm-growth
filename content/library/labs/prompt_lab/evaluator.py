@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 
-
 REQUIRED_FIELDS = {"answer", "status", "citations"}
 ALLOWED_STATUS = {"answered", "insufficient_evidence", "requires_human"}
 

@@ -15,7 +15,6 @@ from llm import (
     parse_json_object,
 )
 
-
 SKILL_IDS = {
     "business",
     "discovery",
@@ -908,7 +907,6 @@ class AIService:
     ) -> AIResult:
         weak = sorted(skills, key=lambda item: item.get("score", 0))[:2]
         weak_text = "、".join(item.get("skill_id", "") for item in weak) or "当前核心能力"
-        lowered = question.lower()
         if any(word in question for word in ("开始", "第一步", "不会", "卡住")):
             answer = (
                 f"先不要继续查资料。拿一张纸写下本周唯一交付物：{task['evidence']}。"

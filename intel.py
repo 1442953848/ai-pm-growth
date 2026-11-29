@@ -9,7 +9,6 @@ import os
 import re
 import threading
 import time
-import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -17,8 +16,9 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from db import connection
+from defusedxml import ElementTree as ET
 
+from db import connection
 
 MAX_BYTES = 5_000_000
 TIMEOUT_SECONDS = 12

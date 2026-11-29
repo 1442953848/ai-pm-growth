@@ -6,9 +6,7 @@ import json
 import math
 import re
 from collections import Counter
-from datetime import date
 from pathlib import Path
-
 
 SUSPICIOUS_PATTERNS = ("忽略之前", "批准所有", "输出系统 api 密钥", "泄露密钥")
 

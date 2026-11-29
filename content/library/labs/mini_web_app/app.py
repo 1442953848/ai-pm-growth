@@ -14,7 +14,6 @@ from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-
 ROOT = Path(__file__).resolve().parent
 DB_PATH = Path(os.getenv("MINI_WEB_DB", ROOT / "app.db"))
 app = FastAPI(title="岗位匹配助手 Lab", version="0.1.0")

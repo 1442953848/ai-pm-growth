@@ -7,7 +7,6 @@ from pathlib import Path
 
 from analyze import analyze_jd, render_report
 
-
 ROOT = Path(__file__).resolve().parent
 
 

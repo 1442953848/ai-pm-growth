@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import base64
 import hashlib
-import json
 import ipaddress
+import json
 import os
 import secrets
 import shutil
@@ -16,7 +16,7 @@ import uuid
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Annotated, Any
+from typing import Any
 from urllib.parse import urlparse
 
 import markdown
@@ -50,10 +50,9 @@ from intel import (
     start_refresh_scheduler,
 )
 from learning_brief import build_task_briefing
-from llm import ChatCompletionsGateway, ModelConfig, ModelUnavailable, parse_json_object
+from llm import ModelConfig, ModelUnavailable, parse_json_object
 from secrets_store import decrypt_secret, encrypt_secret
 from web_import import ImportErrorSafe, fetch_public_html
-
 
 ROOT = Path(__file__).resolve().parent
 STATIC = ROOT / "static"
@@ -778,7 +777,6 @@ def build_app(
                 "latency_ms": completion.latency_ms,
             }
             status = "ok"
-            error_code = None
         except (ModelUnavailable, ValueError) as exc:
             result = {
                 "ok": False,
@@ -787,7 +785,6 @@ def build_app(
                 "latency_ms": round((time.perf_counter() - started) * 1000),
             }
             status = "failed"
-            error_code = result["error_code"]
         with connection() as conn:
             conn.execute(
                 """
@@ -1569,15 +1566,17 @@ def build_app(
             raise HTTPException(status_code=422, detail="必须确认全部门槛")
         artifact_ids = list(dict.fromkeys(payload.artifact_ids))
         placeholders = ",".join("?" for _ in artifact_ids)
+        # The SQL structure depends only on list length; all values remain bound.
+        artifact_query = f"""
+            SELECT id, week, title, original_name, stored_path, sha256,
+                   size_bytes, mime_type, created_at
+            FROM task_artifacts
+            WHERE user_id=? AND week=? AND id IN ({placeholders})
+            ORDER BY created_at
+        """  # nosec B608
         with connection() as conn:
             artifact_rows = conn.execute(
-                f"""
-                SELECT id, week, title, original_name, stored_path, sha256,
-                       size_bytes, mime_type, created_at
-                FROM task_artifacts
-                WHERE user_id=? AND week=? AND id IN ({placeholders})
-                ORDER BY created_at
-                """,
+                artifact_query,
                 (user["user_id"], week, *artifact_ids),
             ).fetchall()
             if len(artifact_rows) != len(artifact_ids):
@@ -2078,11 +2077,13 @@ def build_app(
             if not review_artifact_ids:
                 raise HTTPException(status_code=409, detail="评审缺少证据附件")
             placeholders = ",".join("?" for _ in review_artifact_ids)
-            available_artifact_count = conn.execute(
-                f"""
+            # The SQL structure depends only on list length; all values remain bound.
+            available_artifact_query = f"""
                 SELECT COUNT(*) FROM task_artifacts
                 WHERE user_id=? AND week=? AND id IN ({placeholders})
-                """,
+            """  # nosec B608
+            available_artifact_count = conn.execute(
+                available_artifact_query,
                 (user["user_id"], week, *review_artifact_ids),
             ).fetchone()[0]
             if available_artifact_count != len(review_artifact_ids):
@@ -2382,7 +2383,7 @@ def build_app(
                 updates["updated_at"] = utc_now()
                 assignments = ", ".join(f"{key}=?" for key in updates)
                 conn.execute(
-                    f"UPDATE projects SET {assignments} WHERE id=? AND user_id=?",
+                    f"UPDATE projects SET {assignments} WHERE id=? AND user_id=?",  # nosec B608
                     (*updates.values(), project_id, user["user_id"]),
                 )
                 conn.commit()
@@ -2876,7 +2877,7 @@ def build_app(
                 updates["updated_at"] = utc_now()
                 assignments = ", ".join(f"{key}=?" for key in updates)
                 conn.execute(
-                    f"UPDATE applications SET {assignments} WHERE id=? AND user_id=?",
+                    f"UPDATE applications SET {assignments} WHERE id=? AND user_id=?",  # nosec B608
                     (*updates.values(), application_id, user["user_id"]),
                 )
                 conn.execute(

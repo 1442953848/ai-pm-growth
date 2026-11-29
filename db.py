@@ -8,7 +8,6 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB = ROOT / "data" / "product.db"
 CONTENT_DIR = ROOT / "content"

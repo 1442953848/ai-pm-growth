@@ -1,2 +1,5 @@
 -r requirements.lock
 playwright==1.65.2
+bandit==1.9.4
+pip-audit==2.10.1
+ruff==0.17.6

@@ -7,7 +7,6 @@ from pathlib import Path
 
 from init_db import initialize
 
-
 ROOT = Path(__file__).resolve().parent
 
 

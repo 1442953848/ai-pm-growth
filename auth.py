@@ -8,10 +8,9 @@ import secrets
 import uuid
 from datetime import datetime, timedelta, timezone
 
-from fastapi import Cookie, Header, HTTPException, Request
+from fastapi import Cookie, HTTPException
 
 from db import connection
-
 
 SESSION_COOKIE = "pm_session"
 SESSION_DAYS = 7

@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 import json
 
-from evaluator import validate_output
 from model_client import mock_prompt, real_prompt
 
 

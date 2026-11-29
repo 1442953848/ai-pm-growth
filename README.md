@@ -131,7 +131,11 @@ Windows 用户还可以运行：
 ```bash
 python -m unittest -v
 python scripts/test_labs.py
+python scripts/check_links.py
 node --check static/app.js
+python -m ruff check .
+python -m pip_audit -r requirements.lock
+python -m bandit -q -r main.py ai_service.py auth.py db.py intel.py learning_brief.py llm.py secrets_store.py web_import.py -ll
 ```
 
 完整浏览器闭环：

@@ -7,12 +7,14 @@
 3. `node --check static/app.js` passes.
 4. Playwright browser smoke passes against a fresh database.
 5. `pip check` reports no broken requirements.
-6. `git diff --cached --check` passes.
-7. Secret and local-path scans return no matches.
-8. The staged file list contains no database, logs, encryption key, generated
+6. `ruff check .`, `pip-audit -r requirements.lock`, and Bandit medium/high
+   checks pass.
+7. `git diff --cached --check` passes.
+8. Secret and local-path scans return no matches.
+9. The staged file list contains no database, logs, encryption key, generated
    build artifact, or personal evidence.
-9. GitHub Actions passes on the initial commit.
-10. README contains the real repository URL after the remote exists.
+10. GitHub Actions passes on the initial commit.
+11. README contains the real repository URL after the remote exists.
 
 ## First release
 

@@ -3,12 +3,10 @@
 from __future__ import annotations
 
 import os
-from pathlib import Path
 
 from cryptography.fernet import Fernet, InvalidToken
 
 from db import ROOT
-
 
 KEY_FILE = ROOT / "data" / ".model_encryption_key"
 

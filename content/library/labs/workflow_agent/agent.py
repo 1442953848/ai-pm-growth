@@ -14,7 +14,6 @@ from tools import (
     mock_model_assessment,
 )
 
-
 REQUIRED_FIELDS = {
     "invoice_id",
     "supplier_id",

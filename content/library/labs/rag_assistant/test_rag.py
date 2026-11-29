@@ -5,7 +5,6 @@ from pathlib import Path
 
 from rag_engine import RagAssistant, load_documents
 
-
 ROOT = Path(__file__).resolve().parent
 
 

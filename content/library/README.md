@@ -32,7 +32,7 @@
 
 ## 第一次使用：先做这 30 分钟
 
-1. 直接双击 [教材在线版.html](教材在线版.html)，即可离线阅读全部章节；也可以用 VS Code、Typora、Obsidian 或 Codex 打开 Markdown 分章。
+1. 运行产品后在“内容中心”阅读，或用 VS Code、Typora、Obsidian 或 Codex 打开 Markdown 分章。
 2. 阅读 [课程总览与学习法](00-课程总览与学习法.md)。
 3. 阅读 [成都岗位地图与转型路线](01-成都岗位地图与转型路线.md)，只完成最后的“第一周岗位观察作业”。
 4. 新建 `学习记录/我的学习日志.md`，回答三个问题：
@@ -167,4 +167,4 @@ python scripts\test_labs.py
 
 月度更新流程见 [技术雷达与持续更新](15-技术雷达与持续更新.md)。岗位薪资只表示调研时招聘页面展示值，不代表你的成交薪资，也不保证岗位仍在招聘。
 
-当前版本记录见 [更新记录](更新/2026-11-29-实例版.md)，来源清单见 [source_registry.json](更新/source_registry.json)。
+当前版本记录见 [更新记录](更新/2026-11-30-public-preview.md)，来源清单见 [source_registry.json](../source_registry.json)。

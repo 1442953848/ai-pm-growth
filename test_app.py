@@ -1,12 +1,12 @@
 from __future__ import annotations
 
 import base64
-import tempfile
-import threading
-import unittest
 import json
 import os
 import sqlite3
+import tempfile
+import threading
+import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 

@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-
 BLOCKED_SUPPLIERS = {"S-BLOCKED"}
 PAID_INVOICES: set[str] = set()
 
