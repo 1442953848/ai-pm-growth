@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a2b">
+  <title>AI 产品成长舱</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast hidden"></div>
+
+  <section id="auth-screen" class="auth-screen">
+    <div class="auth-story">
+      <p class="eyebrow">AI PM GROWTH STUDIO</p>
+      <h1>从零基础，<br>长成能交付 AI 产品的人。</h1>
+      <p class="lead">不是学完一套课，而是用目标岗位倒推每日任务、证据和项目门槛。产品、开发、评测与求职在同一个闭环里。</p>
+      <div class="story-steps">
+        <span>01 岗位诊断</span><span>02 每日任务</span><span>03 项目证据</span><span>04 求职转化</span>
+      </div>
+      <div class="signal-card">
+        <div><strong>24</strong><span>周成长路径</span></div>
+        <div><strong>8</strong><span>能力维度</span></div>
+        <div><strong>4</strong><span>完整项目</span></div>
+      </div>
+    </div>
+    <div class="auth-panel">
+      <div class="tabs">
+        <button class="tab active" data-auth-tab="login">登录</button>
+        <button class="tab" data-auth-tab="register">创建账号</button>
+      </div>
+      <form id="login-form" class="auth-form">
+        <label>邮箱<input id="login-email" type="email" autocomplete="username" required></label>
+        <label>密码<input id="login-password" type="password" autocomplete="current-password" required minlength="1"></label>
+        <button type="submit" class="primary">进入成长舱</button>
+      </form>
+      <form id="register-form" class="auth-form hidden">
+        <label>怎么称呼你<input id="register-name" maxlength="40" required></label>
+        <label>邮箱<input id="register-email" type="email" autocomplete="username" required></label>
+        <label>密码（至少 8 位）<input id="register-password" type="password" autocomplete="new-password" minlength="8" required></label>
+        <button type="submit" class="primary">创建我的成长路径</button>
+      </form>
+      <p class="fine-print">账号和学习数据保存在本产品服务端数据库中。</p>
+    </div>
+  </section>
+
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard">
+        <span class="brand-mark">AI</span>
+        <span>产品成长舱<small>Growth Studio</small></span>
+      </a>
+      <nav id="main-nav">
+        <button data-route="dashboard" class="active"><span>今日</span><small>01</small></button>
+        <button data-route="path"><span>成长路径</span><small>02</small></button>
+        <button data-route="projects"><span>项目工作台</span><small>03</small></button>
+        <button data-route="jobs"><span>求职雷达</span><small>04</small></button>
+        <button data-route="portfolio"><span>能力作品集</span><small>05</small></button>
+        <button data-route="content"><span>内容中心</span><small>06</small></button>
+        <button data-route="intel"><span>行业情报</span><small>07</small></button>
+        <button data-route="model-settings"><span>模型设置</span><small>08</small></button>
+      </nav>
+      <div class="profile-mini">
+        <div class="avatar" id="avatar">A</div>
+        <div><strong id="user-name">学习者</strong><span id="user-goal">先完成目标设置</span></div>
+        <button id="account-settings" title="账户设置">⚙</button>
+      </div>
+    </aside>
+
+    <header class="mobile-header">
+      <a class="brand" href="#dashboard"><span class="brand-mark">AI</span>产品成长舱</a>
+      <button id="mobile-menu">菜单</button>
+    </header>
+
+    <main id="main-content"></main>
+    <button id="global-help" class="help-fab" type="button" aria-label="打开站内问教练">不懂？问教练</button>
+  </div>
+
+  <div id="modal-root"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

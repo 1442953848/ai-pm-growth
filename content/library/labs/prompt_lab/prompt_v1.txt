@@ -1,0 +1,4 @@
+请根据资料回答问题，并返回 JSON。
+
+问题：{question}
+资料：{source}

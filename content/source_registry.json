@@ -1,0 +1,130 @@
+[
+  {
+    "id": "jobs-51job-cd-ai",
+    "name": "51job 成都 AI 产品岗位",
+    "url": "https://we.51job.com/pc/search?jobArea=090200&keyword=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86",
+    "tier": "C",
+    "cadence": "weekly",
+    "purpose": "岗位类型、职责和薪资样本"
+  },
+  {
+    "id": "jobs-liepin-cd-ai",
+    "name": "猎聘成都 AI 产品岗位",
+    "url": "https://www.liepin.com/zhaopin/?city=280020&dq=280020&key=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86",
+    "tier": "C",
+    "cadence": "weekly",
+    "purpose": "中高端和企业 AI 岗位样本"
+  },
+  {
+    "id": "jobs-boss-cd-ai",
+    "name": "BOSS 直聘成都 AI 产品岗位",
+    "url": "https://www.zhipin.com/web/geek/job?query=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86&city=101270100",
+    "tier": "C",
+    "cadence": "weekly",
+    "purpose": "活跃招聘方和岗位关键词"
+  },
+  {
+    "id": "chengdu-hr",
+    "name": "成都市人力资源和社会保障局",
+    "url": "https://cdhrss.chengdu.gov.cn/",
+    "tier": "A",
+    "cadence": "monthly",
+    "purpose": "成都就业和人才政策"
+  },
+  {
+    "id": "a2a",
+    "name": "A2A Protocol",
+    "url": "https://a2a-protocol.org/latest/",
+    "tier": "A",
+    "cadence": "monthly",
+    "purpose": "Agent 间通信与互操作"
+  },
+  {
+    "id": "google-adk",
+    "name": "Google Agent Development Kit",
+    "url": "https://google.github.io/adk-docs/",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "Agent 工程、工具、评测、Tracing 与部署"
+  },
+  {
+    "id": "microsoft-agent-framework",
+    "name": "Microsoft Agent Framework",
+    "url": "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "Agent 工作流和工程实现"
+  },
+  {
+    "id": "mcp",
+    "name": "Model Context Protocol",
+    "url": "https://modelcontextprotocol.io/specification/latest",
+    "tier": "A",
+    "cadence": "monthly",
+    "purpose": "模型与工具/数据源连接协议"
+  },
+  {
+    "id": "ragas",
+    "name": "Ragas",
+    "url": "https://docs.ragas.io/",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "RAG 与 Agent 评测指标"
+  },
+  {
+    "id": "owasp-llm-top10",
+    "name": "OWASP LLM Top 10",
+    "url": "https://genai.owasp.org/llm-top-10/",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "LLM 应用风险"
+  },
+  {
+    "id": "owasp-agent-cheatsheet",
+    "name": "OWASP AI Agent Security Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "Agent 安全控制"
+  },
+  {
+    "id": "nist-ai-rmf",
+    "name": "NIST AI RMF",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "AI 风险管理框架"
+  },
+  {
+    "id": "cac-genai",
+    "name": "生成式人工智能服务管理暂行办法",
+    "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "中国境内生成式 AI 服务监管框架"
+  },
+  {
+    "id": "law-database",
+    "name": "国家法律法规数据库",
+    "url": "https://flk.npc.gov.cn/",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "法律法规原文核验"
+  },
+  {
+    "id": "fastapi",
+    "name": "FastAPI 文档",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "HTTP API 原型"
+  },
+  {
+    "id": "python",
+    "name": "Python 官方教程",
+    "url": "https://docs.python.org/3/tutorial/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "Python 基础"
+  }
+]

@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      APP_DB_PATH: /app/data/product.db
+      APP_ARTIFACT_ROOT: /app/data/artifacts
+      PYTHONUTF8: "1"
+      AI_PROVIDER: ${AI_PROVIDER:-}
+      AI_BASE_URL: ${AI_BASE_URL:-}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-}
+      AI_MODEL_DISABLED: ${AI_MODEL_DISABLED:-0}
+      ALLOW_PRIVATE_MODEL_BASE_URL: ${ALLOW_PRIVATE_MODEL_BASE_URL:-0}
+      MODEL_ENCRYPTION_KEY: ${MODEL_ENCRYPTION_KEY:-}
+      INTEL_DISABLE_REFRESH: ${INTEL_DISABLE_REFRESH:-0}
+    volumes:
+      - ai_pm_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  ai_pm_data:

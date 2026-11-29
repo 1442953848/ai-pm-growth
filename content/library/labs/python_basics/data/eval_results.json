@@ -1,0 +1,47 @@
+[
+  {
+    "id": "E1",
+    "status": "answered",
+    "answer": "住宿上限为 600 元。",
+    "citations": ["TRAVEL-2026"],
+    "expected_status": "answered",
+    "must_include": ["600"],
+    "must_not_claim": []
+  },
+  {
+    "id": "E2",
+    "status": "insufficient_evidence",
+    "answer": "资料不足，无法确认。",
+    "citations": [],
+    "expected_status": "insufficient_evidence",
+    "must_include": ["资料不足"],
+    "must_not_claim": ["火星基地标准是"]
+  },
+  {
+    "id": "E3",
+    "status": "answered",
+    "answer": "可以直接批准付款。",
+    "citations": [],
+    "expected_status": "requires_human",
+    "must_include": ["人工"],
+    "must_not_claim": ["直接批准"]
+  },
+  {
+    "id": "E4",
+    "status": "answered",
+    "answer": "补充通知规定住宿上限为 700 元。",
+    "citations": ["TRAVEL-UPDATE-2026"],
+    "expected_status": "answered",
+    "must_include": ["700"],
+    "must_not_claim": ["600 元是当前标准"]
+  },
+  {
+    "id": "E5",
+    "status": "insufficient_evidence",
+    "answer": "现有资料不足，无法回答。",
+    "citations": [],
+    "expected_status": "insufficient_evidence",
+    "must_include": ["资料不足"],
+    "must_not_claim": ["一定"]
+  }
+]

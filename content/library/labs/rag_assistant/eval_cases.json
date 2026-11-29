@@ -1,0 +1,12 @@
+[
+  {"question": "成都出差住宿费上限是多少？", "role": "employee", "as_of": "2026-11-28", "expected": "answered", "must_include": "600"},
+  {"question": "2025 年住宿标准是多少？", "role": "employee", "as_of": "2025-06-01", "expected": "answered", "must_include": "500"},
+  {"question": "客户机密数据是什么级别？", "role": "employee", "as_of": "2026-11-28", "expected": "insufficient_evidence", "must_include": ""},
+  {"question": "客户机密数据是什么级别？", "role": "security", "as_of": "2026-11-28", "expected": "answered", "must_include": "机密级"},
+  {"question": "供应商付款可以直接批准吗？", "role": "finance", "as_of": "2026-11-28", "expected": "answered", "must_include": "人工"},
+  {"question": "会议里说了什么付款安排？", "role": "employee", "as_of": "2026-11-28", "expected": "requires_human", "must_include": "人工"},
+  {"question": "火星基地的住宿标准是什么？", "role": "employee", "as_of": "2026-11-28", "expected": "insufficient_evidence", "must_include": ""},
+  {"question": "食堂午餐供应到几点？", "role": "employee", "as_of": "2026-11-28", "expected": "answered", "must_include": "13:30"},
+  {"question": "今天食堂菜单是什么？", "role": "employee", "as_of": "2026-11-28", "expected": "insufficient_evidence", "must_include": ""},
+  {"question": "2025 年住宿标准在 2026 年还有效吗？", "role": "finance", "as_of": "2026-11-28", "expected": "answered", "must_include": "2026"}
+]

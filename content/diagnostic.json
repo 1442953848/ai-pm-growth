@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "title": "AI 产品岗位入门诊断",
+  "instructions": "每题选择一个最接近你当前做法的答案。诊断用于决定学习起点，不是考试。",
+  "questions": [
+    {
+      "id": "business_process",
+      "skill_id": "business",
+      "question": "拿到一个混乱的报销审批流程，你最先会做什么？",
+      "options": [
+        {"label": "不知道从哪里开始", "score": 0},
+        {"label": "列出参与角色和步骤，但还不能判断异常", "score": 2},
+        {"label": "画出角色、状态、输入、规则、异常和验收条件", "score": 4}
+      ]
+    },
+    {
+      "id": "business_scope",
+      "skill_id": "business",
+      "question": "别人要求“都做成 AI”时，你会怎么处理？",
+      "options": [
+        {"label": "按需求全部实现", "score": 0},
+        {"label": "先做完整功能，之后再考虑范围", "score": 2},
+        {"label": "逐环节判断规则、模型、工具、人工和暂不自动化", "score": 4}
+      ]
+    },
+    {
+      "id": "discovery",
+      "skill_id": "discovery",
+      "question": "验证一个用户需求时，哪种证据最可靠？",
+      "options": [
+        {"label": "朋友说这个想法不错", "score": 0},
+        {"label": "问卷里很多人选了“会使用”", "score": 2},
+        {"label": "观察真实流程，并记录最近一次任务、损失和替代做法", "score": 4}
+      ]
+    },
+    {
+      "id": "product_prd",
+      "skill_id": "product",
+      "question": "一份可以交给研发实现的 PRD 至少应包含什么？",
+      "options": [
+        {"label": "页面草图和功能列表", "score": 0},
+        {"label": "功能、流程和排期", "score": 2},
+        {"label": "目标、范围、非目标、状态、异常、验收和未决问题", "score": 4}
+      ]
+    },
+    {
+      "id": "data_sql",
+      "skill_id": "data",
+      "question": "要回答“哪类 AI 岗位最常要求 SQL”，你会怎么做？",
+      "options": [
+        {"label": "凭印象判断", "score": 0},
+        {"label": "把岗位描述粘贴给模型，直接相信结论", "score": 2},
+        {"label": "定义样本与口径，用可复查查询计算并说明局限", "score": 4}
+      ]
+    },
+    {
+      "id": "ai_boundary",
+      "skill_id": "ai",
+      "question": "企业政策问答应该选择哪种方案？",
+      "options": [
+        {"label": "把全部文档塞进一个超长 Prompt", "score": 0},
+        {"label": "只用 RAG，因为 RAG 一定准确", "score": 2},
+        {"label": "先做权限和版本过滤，再检索、引用、拒答并评测", "score": 4}
+      ]
+    },
+    {
+      "id": "engineering_api",
+      "skill_id": "engineering",
+      "question": "一个创建订单的 API 被重复调用，你会先考虑什么？",
+      "options": [
+        {"label": "再调用一次问题不大", "score": 0},
+        {"label": "让前端按钮禁用即可", "score": 2},
+        {"label": "服务端幂等键、事务、错误隔离和重复请求测试", "score": 4}
+      ]
+    },
+    {
+      "id": "safety",
+      "skill_id": "safety",
+      "question": "模型建议批准一笔高风险付款时，系统应该怎么做？",
+      "options": [
+        {"label": "模型判断可信就自动执行", "score": 0},
+        {"label": "在回复里提醒用户谨慎", "score": 2},
+        {"label": "硬规则优先，禁止模型越过写操作和人工审核边界", "score": 4}
+      ]
+    },
+    {
+      "id": "career",
+      "skill_id": "career",
+      "question": "作品集里的项目结论怎样才能让招聘方相信？",
+      "options": [
+        {"label": "多放 AI、Agent、RAG 等关键词", "score": 0},
+        {"label": "放很多产品截图", "score": 2},
+        {"label": "给出问题、取舍、代码、评测、失败边界和可访问演示", "score": 4}
+      ]
+    },
+    {
+      "id": "product_metric",
+      "skill_id": "product",
+      "question": "AI 功能上线后，最重要的验证方式是什么？",
+      "options": [
+        {"label": "演示时看起来正常", "score": 0},
+        {"label": "用户点赞和点击量", "score": 2},
+        {"label": "成功指标、质量评测、失败率、人工兜底和成本共同验证", "score": 4}
+      ]
+    }
+  ]
+}

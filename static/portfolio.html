@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>能力作品集</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <style>
+    body { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+    .object { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="portfolio">正在加载…</div>
+  <script>
+    const token = location.pathname.split("/").filter(Boolean).at(-1);
+    function esc(v) { return String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;"); }
+    fetch(`/api/public/portfolio/${encodeURIComponent(token)}`).then(r => r.json()).then(data => {
+      document.title = `${data.display_name} · 能力作品集`;
+      document.querySelector("#portfolio").innerHTML = `
+        <section class="portfolio-hero"><span class="chip orange">${esc(data.target_city)} · ${esc(data.target_role)}</span><h1>${esc(data.display_name)}</h1><p class="lead">${data.tasks.length} 项通过任务 · ${data.projects.length} 个可展示项目</p></section>
+        <h2>项目</h2>${data.projects.map(p => `<article class="card" style="margin:16px 0"><h2>${esc(p.name)}</h2><p class="object">${esc(p.problem)}</p><p>${p.demo_url ? `<a href="${esc(p.demo_url)}" target="_blank">Demo</a>` : ""} ${p.code_url ? `<a href="${esc(p.code_url)}" target="_blank">代码</a>` : ""}</p><p class="object">${esc(p.eval_summary)}</p></article>`).join("")}
+        <h2>任务证据</h2>${data.tasks.map(t => `<article class="card" style="margin:16px 0"><span class="chip">W${t.week}</span><p class="object">${esc(t.evidence)}</p><small class="muted">${esc(t.reflection)}</small></article>`).join("")}`;
+    }).catch(() => document.querySelector("#portfolio").innerHTML = '<div class="empty">作品集不存在或未公开。</div>');
+  </script>
+</body>
+</html>

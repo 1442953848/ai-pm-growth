@@ -1,0 +1,7 @@
+{
+  "invoice_id": "INV-2001",
+  "supplier_id": "S-ACTIVE",
+  "department": "operations",
+  "amount": 68000,
+  "request_id": "REQ-2001"
+}

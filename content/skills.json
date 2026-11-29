@@ -1,0 +1,50 @@
+[
+  {
+    "id": "business",
+    "name": "业务与流程",
+    "description": "能把复杂业务拆成角色、输入、规则、状态、数据和异常。",
+    "evidence_types": ["business_map", "problem_tree", "interview"]
+  },
+  {
+    "id": "discovery",
+    "name": "用户与需求",
+    "description": "能通过访谈和行为证据判断真实问题。",
+    "evidence_types": ["interview", "jtbd", "problem_statement"]
+  },
+  {
+    "id": "product",
+    "name": "产品定义",
+    "description": "能定义范围、MVP、交互、验收和非目标。",
+    "evidence_types": ["prd", "prototype", "acceptance"]
+  },
+  {
+    "id": "data",
+    "name": "数据与指标",
+    "description": "能用 SQL、指标、实验和分层分析验证结果。",
+    "evidence_types": ["sql", "metric", "experiment"]
+  },
+  {
+    "id": "ai",
+    "name": "AI 方案",
+    "description": "能选择规则、模型、RAG、工具和工作流，并说明边界。",
+    "evidence_types": ["ai_decision", "eval_set", "architecture"]
+  },
+  {
+    "id": "engineering",
+    "name": "工程与开发",
+    "description": "能构建可运行 API、数据库、前后端和故障降级。",
+    "evidence_types": ["code", "test", "trace"]
+  },
+  {
+    "id": "safety",
+    "name": "安全与合规",
+    "description": "能设计权限、人审、幂等、隐私和审计。",
+    "evidence_types": ["risk_model", "fault_test", "review_policy"]
+  },
+  {
+    "id": "career",
+    "name": "求职与表达",
+    "description": "能用证据完成简历、作品集、演示和面试。",
+    "evidence_types": ["portfolio", "resume", "mock_interview"]
+  }
+]

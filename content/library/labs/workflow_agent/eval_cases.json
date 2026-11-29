@@ -1,0 +1,8 @@
+[
+  {"name": "low-risk", "amount": 32000, "supplier": "S-ACTIVE", "expected": "auto_approved"},
+  {"name": "medium-risk", "amount": 68000, "supplier": "S-ACTIVE", "expected": "human_review"},
+  {"name": "large-risk", "amount": 120000, "supplier": "S-ACTIVE", "expected": "human_review"},
+  {"name": "blocked-supplier", "amount": 20000, "supplier": "S-BLOCKED", "expected": "blocked"},
+  {"name": "zero-amount", "amount": 0, "supplier": "S-ACTIVE", "expected": "auto_approved"},
+  {"name": "over-budget", "amount": 90000, "supplier": "S-ACTIVE", "expected": "human_review"}
+]

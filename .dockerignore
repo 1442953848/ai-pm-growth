@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+data
+backups
+logs
+ui-smoke
+node_modules
+dogfood-output
+*.png
+docs/screenshots

@@ -1,0 +1,29 @@
+name: Product or content improvement
+description: Propose a learning, automation, or product workflow improvement
+title: "[Improvement] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Learner problem
+      description: What gets stuck, and what evidence shows it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: automation
+    attributes:
+      label: Automation and failure behavior
+      description: What should the system do automatically, and how should it behave when unavailable?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
