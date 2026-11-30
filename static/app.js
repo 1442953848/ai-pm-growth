@@ -289,7 +289,7 @@ async function renderDashboard() {
     ? `${escapeHtml(state.aiStatus.provider)} · ${escapeHtml(state.aiStatus.model)}`
     : "模型未配置 · 规则降级";
   $("#main-content").innerHTML = `
-    ${pageHead("TODAY / 成长闭环", `今天，推进第 ${data.week} 周`, `${data.profile.target_city} · ${data.profile.target_role}`, `<span class="chip">${onboarding ? "计划运行中" : "待完成定位"}</span><span class="chip ${state.aiStatus?.enabled ? "" : "orange"}" style="margin-left:8px">${aiLabel}</span>`)}
+    ${pageHead("TODAY / 成长闭环", `今天，推进第 ${data.week} 周`, `${data.profile.target_city} · ${data.profile.target_role}`, `<span class="chip orange">非认证自学方案</span><span class="chip">${onboarding ? "计划运行中" : "待完成定位"}</span><span class="chip ${state.aiStatus?.enabled ? "" : "orange"}" style="margin-left:8px">${aiLabel}</span>`)}
     ${!onboarding ? `<section class="card accent" style="margin-bottom:20px">
       <h2>先建立你的个人路线</h2>
       <p>完成岗位目标和八维基线后，系统会确定当前差距，并让今日任务、项目与求职雷达使用同一套证据。</p>
@@ -526,6 +526,14 @@ async function renderContent() {
   state.content = content;
   $("#main-content").innerHTML = `
     ${pageHead("CONTENT & SOURCES", "内容中心", "课程内容、来源和版本与用户证据分开管理。", `<span class="chip">产品 v${content.product_version}</span>`)}
+    <section class="card accent" style="margin-bottom:20px">
+      <span class="eyebrow">CREDENTIAL STATUS</span>
+      <h2>${escapeHtml(content.credential_policy.title)}</h2>
+      <p>${escapeHtml(content.credential_policy.summary)}</p>
+      <div class="kv"><span>外部背书</span><span>无</span><span>证书 / 学分</span><span>不授予</span><span>就业保证</span><span>无</span></div>
+      <ul>${content.credential_policy.not_claimed.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+      <p class="muted">${escapeHtml(content.credential_policy.external_credentials)}</p>
+    </section>
     <section class="grid-2">
       <article class="card"><h2>内容版本</h2><div class="kv"><span>课程</span><span>v${escapeHtml(content.curriculum_version)}</span><span>能力</span><span>${content.skills.length} 个维度</span><span>任务</span><span>24 周</span></div><p class="muted">内容更新不会修改已完成任务的历史评分。</p></article>
       <article class="card"><h2>AI 判断</h2><div class="kv"><span>供应商</span><span>${escapeHtml(state.aiStatus?.provider || "未配置")}</span><span>模型</span><span>${escapeHtml(state.aiStatus?.model || "规则降级")}</span><span>原则</span><span>结构化输出 + Schema 校验 + 失败降级</span></div><p class="muted">模型失败时不会伪装为模型结论，历史记录保留错误码。</p></article>

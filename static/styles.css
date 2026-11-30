@@ -45,6 +45,7 @@ a { color: inherit; }
 .auth-story h1 { font-size: clamp(42px, 5.6vw, 76px); line-height: 1.08; margin: 14px 0 24px; letter-spacing: -.04em; }
 .story-steps { display: flex; flex-wrap: wrap; gap: 10px; margin: 32px 0; }
 .story-steps span { border: 1px solid rgba(255,255,255,.22); padding: 8px 12px; border-radius: 999px; }
+.credential-note { max-width: 620px; padding: 10px 14px; border-radius: 10px; background: rgba(241,199,91,.14); border: 1px solid rgba(241,199,91,.4); color: #f5df9e; font-size: 13px; }
 .signal-card {
   display: grid; grid-template-columns: repeat(3, 1fr); max-width: 520px;
   border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius); overflow: hidden;

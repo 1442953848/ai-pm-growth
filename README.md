@@ -2,6 +2,10 @@
 
 **信息优先、证据驱动、可本地自托管的 AI 产品经理转型工作台。**
 
+> **认证状态：非认证自学方案。** 本项目不授予证书、学分、学位或职业资格，不代表任何院校、教育主管部门、厂商或行业协会的背书，也不保证录用或薪资。公开岗位、官方文档、OWASP/NIST 资料和可运行项目只能提供可追溯依据，不能等同于机构认证。
+
+![非认证声明](docs/screenshots/credential-policy.png)
+
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -168,6 +172,7 @@ docs/                架构、产品设计、自托管与路线图
 
 - [架构与信任边界](docs/architecture.md)
 - [产品设计原则](docs/product-design.md)
+- [学习路径依据与非认证声明](docs/curriculum-provenance.md)
 - [模型配置与降级](docs/model-setup.md)
 - [自托管指南](docs/self-hosting.md)
 - [功能验收与已知边界](docs/validation.md)
@@ -177,6 +182,7 @@ docs/                架构、产品设计、自托管与路线图
 
 ## 当前边界
 
+- 不是经院校、政府或行业协会认证的课程，不授予证书或学分。
 - 这是公开预览版，不是高并发多租户 SaaS。
 - SQLite 适合个人或小范围可信部署。
 - 招聘平台通常需要登录或动态加载；系统不会自动绕过访问控制。

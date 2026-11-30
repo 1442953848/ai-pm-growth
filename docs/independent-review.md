@@ -27,3 +27,17 @@ only documentation or presenter text.
 
 Those actions require the repository owner’s external account and remote URL.
 The local project intentionally does not fabricate them.
+
+## Post-release credential audit
+
+A user review identified that the editorial 24-week route had no external
+institutional accreditation. That criticism is valid and the product must not
+imply otherwise.
+
+The project now exposes a machine-readable `non_accredited` policy in
+`content/credential_policy.json`, surfaces it on the home/auth screen and content
+center, documents the distinction between traceable sources and institutional
+endorsement, and adds the disclaimer to the public release notes.
+
+The product still does not issue certificates, credits, degrees, professional
+qualifications, employment guarantees, or third-party credential verification.

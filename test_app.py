@@ -828,6 +828,9 @@ class ProductTests(unittest.TestCase):
     def test_content_resources_are_available_in_product(self) -> None:
         content = self.client.get("/api/content").json()
         self.assertGreater(len(content["resources"]), 10)
+        self.assertEqual(content["credential_policy"]["status"], "non_accredited")
+        self.assertFalse(content["credential_policy"]["credential_issued"])
+        self.assertFalse(content["credential_policy"]["external_endorsement"])
         first = content["resources"][0]
         response = self.client.get(
             "/api/resource", params={"resource_id": first["id"]}

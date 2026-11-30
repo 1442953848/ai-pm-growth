@@ -38,6 +38,7 @@ from auth import (
 from db import (
     connection,
     init_db,
+    load_credential_policy,
     load_curriculum,
     load_diagnostic,
     load_project_templates,
@@ -58,7 +59,7 @@ ROOT = Path(__file__).resolve().parent
 STATIC = ROOT / "static"
 SOURCE_REGISTRY = ROOT / "content" / "source_registry.json"
 TEACHING_ROOT = ROOT / "content" / "library"
-APP_VERSION = "0.1.0"
+APP_VERSION = "0.1.1"
 MAX_ARTIFACT_BYTES = 2_000_000
 ARTIFACT_MIME_TYPES = {
     ".md": "text/markdown",
@@ -3115,6 +3116,7 @@ def build_app(
             "skills": load_skills(),
             "sources": sources,
             "product_version": APP_VERSION,
+            "credential_policy": load_credential_policy(),
             "resources": resource_index(),
         }
 
