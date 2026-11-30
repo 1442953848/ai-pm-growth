@@ -524,6 +524,7 @@ async function renderContent() {
     api("/api/ai/history?limit=12"),
   ]);
   state.content = content;
+  const sourceById = Object.fromEntries(content.sources.map(item => [item.id, item]));
   $("#main-content").innerHTML = `
     ${pageHead("CONTENT & SOURCES", "内容中心", "课程内容、来源和版本与用户证据分开管理。", `<span class="chip">产品 v${content.product_version}</span>`)}
     <section class="card accent" style="margin-bottom:20px">
@@ -533,6 +534,30 @@ async function renderContent() {
       <div class="kv"><span>外部背书</span><span>无</span><span>证书 / 学分</span><span>不授予</span><span>就业保证</span><span>无</span></div>
       <ul>${content.credential_policy.not_claimed.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
       <p class="muted">${escapeHtml(content.credential_policy.external_credentials)}</p>
+    </section>
+    <section class="card" style="margin-bottom:20px">
+      <div class="section-head" style="margin:0 0 10px"><div><span class="eyebrow">CREDENTIAL ARCHITECTURE</span><h2>认证机构级体系对标</h2></div><span class="chip orange">对标，不等同认证</span></div>
+      <p>产品按人员认证体系的常见结构拆分能力标准、证据、考核和治理，但当前没有独立考官、监考、双评、申诉、复认证或认证机构合作。</p>
+      <div class="grid-2">
+        <div>
+          <h3>四级成熟度</h3>
+          <div class="check-list">${content.credential_framework.levels.map(level => `<div><strong>${escapeHtml(level.name)}</strong> <span class="chip ${level.status === "active" ? "" : "orange"}">${level.status === "active" ? "已有" : "未实现"}</span><div class="muted">${escapeHtml(level.description)}</div><small>${escapeHtml(level.credential_value)}</small></div>`).join("")}</div>
+        </div>
+        <div>
+          <h3>作品评估蓝本</h3>
+          <p class="muted">${escapeHtml(content.assessment_rubric.notice)}</p>
+          <div class="kv">${content.assessment_rubric.dimensions.map(item => `<span>${escapeHtml(item.name)}</span><span>${item.weight}%</span>`).join("")}</div>
+          <p><strong>合格规则：</strong>${escapeHtml(content.assessment_rubric.completion_rule)}</p>
+        </div>
+      </div>
+      <details style="margin-top:14px"><summary><strong>查看公开标准、机构与产品落实规则</strong></summary>
+        <div class="source-list" style="margin-top:12px">${content.credential_framework.benchmarks.map(item => `
+          <div class="source-row"><div><strong>${escapeHtml(item.dimension)}</strong><p>${escapeHtml(item.product_rule)}</p><div class="meta-row">${item.sources.map(id => sourceById[id] ? `<a class="chip" href="${escapeHtml(sourceById[id].url)}" target="_blank" rel="noreferrer">${escapeHtml(sourceById[id].name)}</a>` : "").join("")}</div></div></div>
+        `).join("")}</div>
+        <h3>正式认证还必须具备</h3>
+        <ul>${content.credential_framework.formal_certification_requirements.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+        <p class="muted">${escapeHtml(content.credential_framework.benchmark_notice)}</p>
+      </details>
     </section>
     <section class="grid-2">
       <article class="card"><h2>内容版本</h2><div class="kv"><span>课程</span><span>v${escapeHtml(content.curriculum_version)}</span><span>能力</span><span>${content.skills.length} 个维度</span><span>任务</span><span>24 周</span></div><p class="muted">内容更新不会修改已完成任务的历史评分。</p></article>

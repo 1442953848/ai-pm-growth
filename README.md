@@ -6,6 +6,10 @@
 
 ![非认证声明](docs/screenshots/credential-policy.png)
 
+产品进一步按人员认证体系拆出能力标准、作品证据、独立人工考核与受认可认证四层，并公开当前缺口。
+
+![认证体系对标](docs/screenshots/credential-framework.png)
+
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -173,6 +177,7 @@ docs/                架构、产品设计、自托管与路线图
 - [架构与信任边界](docs/architecture.md)
 - [产品设计原则](docs/product-design.md)
 - [学习路径依据与非认证声明](docs/curriculum-provenance.md)
+- [认证体系对标](docs/credential-benchmark.md)
 - [模型配置与降级](docs/model-setup.md)
 - [自托管指南](docs/self-hosting.md)
 - [功能验收与已知边界](docs/validation.md)

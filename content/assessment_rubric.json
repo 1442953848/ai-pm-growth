@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "status": "portfolio_evidence_only",
+  "notice": "该量规用于自评、AI 辅助评审或请外部导师评分，不是受认可证书考试。",
+  "dimensions": [
+    {
+      "id": "problem",
+      "name": "问题与用户",
+      "weight": 20,
+      "evidence_required": ["真实或明确标注的模拟输入", "受影响角色", "现状流程", "问题证据", "反例"]
+    },
+    {
+      "id": "product",
+      "name": "产品定义与范围",
+      "weight": 15,
+      "evidence_required": ["目标", "非目标", "MVP", "异常路径", "验收标准"]
+    },
+    {
+      "id": "ai_fit",
+      "name": "AI 适用性与技术取舍",
+      "weight": 15,
+      "evidence_required": ["规则/模型/工具/人工分工", "替代方案", "成本与延迟", "失败边界"]
+    },
+    {
+      "id": "engineering",
+      "name": "工程质量",
+      "weight": 15,
+      "evidence_required": ["可运行代码", "数据流", "接口或工具契约", "测试", "从零复现"]
+    },
+    {
+      "id": "evaluation",
+      "name": "评测与数据",
+      "weight": 15,
+      "evidence_required": ["评测集", "通过标准", "badcase", "样本局限", "人工复核"]
+    },
+    {
+      "id": "safety",
+      "name": "安全、隐私与人审",
+      "weight": 10,
+      "evidence_required": ["权限", "敏感信息", "高风险动作", "审计", "故障降级"]
+    },
+    {
+      "id": "communication",
+      "name": "证据表达",
+      "weight": 10,
+      "evidence_required": ["来源可回查", "事实与假设分开", "真实与模拟分开", "10 分钟演示"]
+    }
+  ],
+  "levels": [
+    {"score": 0, "label": "未提交或无法复核"},
+    {"score": 1, "label": "只有计划与观点"},
+    {"score": 2, "label": "有产物但缺少验证"},
+    {"score": 3, "label": "可运行并说明取舍"},
+    {"score": 4, "label": "有测试、失败边界和独立复核"}
+  ],
+  "completion_rule": "总分至少 75，且问题、工程质量、评测和安全四项均不得低于 2。",
+  "independence_rule": "内部 AI/规则评审不能作为正式认证结果；最多作为形成性反馈。"
+}
