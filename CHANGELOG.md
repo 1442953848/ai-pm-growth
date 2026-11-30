@@ -3,6 +3,22 @@
 All notable changes are documented here. The format follows Keep a Changelog
 and the project follows Semantic Versioning once a public release is created.
 
+## [0.1.2] - 2026-11-30
+
+### Added
+
+- Added an explicit four-level credential architecture: self-study record,
+  portfolio evidence, independent human assessment, and accredited personnel
+  certification.
+- Added a formal assessment blueprint with weighted dimensions, evidence
+  requirements, minimum-section rules, and a prohibition on treating internal AI
+  review as certification.
+- Added public benchmark mapping to SFIA, DigComp, UNESCO AI competency
+  frameworks, ACM/IEEE-CS/AAAI CS2023, ISO/IEC 17024, and official vendor AI
+  certification pages.
+- The UI now exposes benchmark alignment, current maturity, and the exact
+  requirements missing before formal credentialing.
+
 ## [0.1.1] - 2026-11-30
 
 ### Changed

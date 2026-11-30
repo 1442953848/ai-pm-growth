@@ -831,6 +831,22 @@ class ProductTests(unittest.TestCase):
         self.assertEqual(content["credential_policy"]["status"], "non_accredited")
         self.assertFalse(content["credential_policy"]["credential_issued"])
         self.assertFalse(content["credential_policy"]["external_endorsement"])
+        framework = content["credential_framework"]
+        self.assertEqual(
+            [item["id"] for item in framework["levels"]],
+            [
+                "self_study",
+                "portfolio_evidence",
+                "independent_assessment",
+                "accredited_certification",
+            ],
+        )
+        self.assertEqual(framework["levels"][-1]["status"], "not_available")
+        self.assertGreaterEqual(len(framework["benchmarks"]), 6)
+        self.assertEqual(
+            content["assessment_rubric"]["status"],
+            "portfolio_evidence_only",
+        )
         first = content["resources"][0]
         response = self.client.get(
             "/api/resource", params={"resource_id": first["id"]}

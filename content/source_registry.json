@@ -126,5 +126,69 @@
     "tier": "B",
     "cadence": "quarterly",
     "purpose": "Python 基础"
+  },
+  {
+    "id": "sfia",
+    "name": "SFIA",
+    "url": "https://sfia-online.org/en",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "数字、数据和技术能力的国际通用技能框架"
+  },
+  {
+    "id": "digcomp",
+    "name": "European Digital Competence Framework (DigComp)",
+    "url": "https://joint-research-centre.ec.europa.eu/digcomp_en",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "欧盟数字能力框架"
+  },
+  {
+    "id": "unesco-ai-competency",
+    "name": "UNESCO AI Competency Framework for Students",
+    "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "学生 AI 能力框架"
+  },
+  {
+    "id": "acm-cs2023",
+    "name": "ACM/IEEE-CS/AAAI Computer Science Curricula 2023",
+    "url": "https://csed.acm.org/",
+    "tier": "A",
+    "cadence": "annually",
+    "purpose": "计算机科学课程与能力知识域"
+  },
+  {
+    "id": "iso-17024",
+    "name": "ISO/IEC 17024",
+    "url": "https://www.iso.org/standard/52993.html",
+    "tier": "A",
+    "cadence": "annually",
+    "purpose": "人员认证机构通用要求，用于设计正式认证治理边界"
+  },
+  {
+    "id": "aws-ai-practitioner",
+    "name": "AWS Certified AI Practitioner",
+    "url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "厂商 AI 基础认证的公开考试与准备结构"
+  },
+  {
+    "id": "microsoft-ai-fundamentals",
+    "name": "Microsoft Certified: Azure AI Fundamentals",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "厂商 AI 基础认证的公开考试结构"
+  },
+  {
+    "id": "google-genai-leader",
+    "name": "Google Cloud Generative AI Leader",
+    "url": "https://cloud.google.com/learn/certification/generative-ai-leader",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "厂商生成式 AI 领导力认证的公开考试结构"
   }
 ]
