@@ -18,6 +18,7 @@ SEED_DIAGNOSTIC = CONTENT_DIR / "diagnostic.json"
 CREDENTIAL_POLICY = CONTENT_DIR / "credential_policy.json"
 CREDENTIAL_FRAMEWORK = CONTENT_DIR / "credential_framework.json"
 ASSESSMENT_RUBRIC = CONTENT_DIR / "assessment_rubric.json"
+VERSION_FILE = ROOT / "VERSION.json"
 
 
 def db_path() -> Path:
@@ -328,3 +329,7 @@ def load_credential_framework() -> dict:
 
 def load_assessment_rubric() -> dict:
     return json.loads(ASSESSMENT_RUBRIC.read_text(encoding="utf-8"))
+
+
+def load_version_info() -> dict:
+    return json.loads(VERSION_FILE.read_text(encoding="utf-8"))

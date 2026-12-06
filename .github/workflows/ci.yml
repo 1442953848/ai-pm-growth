@@ -25,6 +25,8 @@ jobs:
       - run: python -m ruff check .
       - run: python -m pip_audit -r requirements.lock
       - run: python -m bandit -q -r main.py ai_service.py auth.py db.py intel.py learning_brief.py llm.py secrets_store.py web_import.py -ll
+      - run: python scripts/build_curriculum.py
+      - run: git diff --exit-code -- content/library/教材在线版.html
       - run: python -m py_compile main.py ai_service.py auth.py db.py intel.py learning_brief.py llm.py secrets_store.py web_import.py
       - run: node --check static/app.js
       - run: python scripts/check_links.py

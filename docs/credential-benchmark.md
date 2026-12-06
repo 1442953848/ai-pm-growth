@@ -16,6 +16,7 @@
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 厂商 AI 基础认证 | 明确考试范围、准备路径和能力验证 | 不宣称替代 AWS 证书 |
 | [Microsoft Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/) | 厂商 AI 基础认证 | 公开考试目标与技能域 | 不宣称替代 Microsoft 证书 |
 | [Google Cloud Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | 厂商生成式 AI 领导力认证 | 生成式 AI 业务价值、风险和治理结构 | 不宣称替代 Google Cloud 证书 |
+| [个人信息保护合规审计人员能力评价](https://www.cac.gov.cn/2026-11/25/c_1797277551485213.htm) | 中央网信办指导、中国网络空间安全协会组织的资格审核、统一笔试、高级面试和证书流程 | 资格条件、材料审核、统一考试、职业道德和证书治理 | 领域是个人信息保护审计，不是 AI 产品经理认证，也不能迁移为本项目背书 |
 
 ## 产品采用的四层结构
 

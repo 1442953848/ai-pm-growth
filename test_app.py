@@ -828,6 +828,8 @@ class ProductTests(unittest.TestCase):
     def test_content_resources_are_available_in_product(self) -> None:
         content = self.client.get("/api/content").json()
         self.assertGreater(len(content["resources"]), 10)
+        self.assertEqual(content["curriculum_version"], "2.1")
+        self.assertEqual(content["content_review_date"], "2026-12-06")
         self.assertEqual(content["credential_policy"]["status"], "non_accredited")
         self.assertFalse(content["credential_policy"]["credential_issued"])
         self.assertFalse(content["credential_policy"]["external_endorsement"])
@@ -847,6 +849,12 @@ class ProductTests(unittest.TestCase):
             content["assessment_rubric"]["status"],
             "portfolio_evidence_only",
         )
+        offline = Path(__file__).resolve().parent / "content" / "library" / "教材在线版.html"
+        self.assertTrue(offline.is_file())
+        offline_text = offline.read_text(encoding="utf-8")
+        self.assertIn("非认证", offline_text)
+        self.assertIn("三层评测证据", offline_text)
+        self.assertGreater(offline.stat().st_size, 100_000)
         first = content["resources"][0]
         response = self.client.get(
             "/api/resource", params={"resource_id": first["id"]}

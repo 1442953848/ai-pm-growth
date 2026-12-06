@@ -25,13 +25,13 @@
       "id": "engineering",
       "name": "工程质量",
       "weight": 15,
-      "evidence_required": ["可运行代码", "数据流", "接口或工具契约", "测试", "从零复现"]
+      "evidence_required": ["可运行代码", "数据流", "接口或工具契约", "测试", "从零复现", "静态与依赖安全扫描", "AI 生成差异的人工复核"]
     },
     {
       "id": "evaluation",
       "name": "评测与数据",
       "weight": 15,
-      "evidence_required": ["评测集", "通过标准", "badcase", "样本局限", "人工复核"]
+      "evidence_required": ["静态评测集", "生产行为监控或可复现模拟", "对抗审计", "逐项硬门槛", "badcase", "样本局限", "人工复核"]
     },
     {
       "id": "safety",

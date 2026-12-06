@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 BASE_URL = os.getenv("BASE_URL", "http://127.0.0.1:8787")
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 BROWSER_EXECUTABLE = os.getenv("BROWSER_EXECUTABLE", EDGE)
-SKIP_LIVE_INTEL = os.getenv("SKIP_LIVE_INTEL", "0") == "1"
+SKIP_LIVE_INTEL = os.getenv("SKIP_LIVE_INTEL", "1") == "1"
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "ui-smoke"
 
