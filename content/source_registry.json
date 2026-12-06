@@ -190,5 +190,61 @@
     "tier": "B",
     "cadence": "quarterly",
     "purpose": "厂商生成式 AI 领导力认证的公开考试结构"
+  },
+  {
+    "id": "openai-alignment-evals",
+    "name": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "静态评测、生产监控和对抗审计的三层评测证据"
+  },
+  {
+    "id": "google-gemini-mid-conversation",
+    "name": "Gemini API mid-conversation instructions",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "会话中系统指令与工具更新的厂商预览能力"
+  },
+  {
+    "id": "github-ai-code-security",
+    "name": "Building securely when AI writes code",
+    "url": "https://github.blog/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "tier": "B",
+    "cadence": "monthly",
+    "purpose": "AI 生成代码的静态、AI 扫描和人工安全复核"
+  },
+  {
+    "id": "github-private-vulnerability",
+    "name": "Private vulnerability reporting",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "开源项目私有漏洞报告与披露治理"
+  },
+  {
+    "id": "bair-frontiercs2",
+    "name": "FrontierCS 2",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "tier": "B",
+    "cadence": "quarterly",
+    "purpose": "开放式研发 Agent 隐藏工作负载与逐项门槛评测"
+  },
+  {
+    "id": "cac-ai-content-governance",
+    "name": "清朗·整治 AI 应用乱象第二阶段",
+    "url": "https://www.cac.gov.cn/2026-09/02/c_1790099041364574.htm",
+    "tier": "A",
+    "cadence": "quarterly",
+    "purpose": "AI 生成内容、仿冒、未成年人和违规应用治理信号"
+  },
+  {
+    "id": "cac-pip-audit-credential",
+    "name": "个人信息保护合规审计人员能力评价",
+    "url": "https://www.cac.gov.cn/2026-11/25/c_1797277551485213.htm",
+    "tier": "A",
+    "cadence": "annually",
+    "purpose": "官方指导的资格审核、统一考试、面试和证书流程案例"
   }
 ]

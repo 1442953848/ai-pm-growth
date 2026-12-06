@@ -560,7 +560,7 @@ async function renderContent() {
       </details>
     </section>
     <section class="grid-2">
-      <article class="card"><h2>内容版本</h2><div class="kv"><span>课程</span><span>v${escapeHtml(content.curriculum_version)}</span><span>能力</span><span>${content.skills.length} 个维度</span><span>任务</span><span>24 周</span></div><p class="muted">内容更新不会修改已完成任务的历史评分。</p></article>
+      <article class="card"><h2>内容版本</h2><div class="kv"><span>课程</span><span>v${escapeHtml(content.curriculum_version)}</span><span>复核日期</span><span>${escapeHtml(content.content_review_date)}</span><span>能力</span><span>${content.skills.length} 个维度</span><span>任务</span><span>24 周</span></div><p class="muted">内容更新不会修改已完成任务的历史评分。</p></article>
       <article class="card"><h2>AI 判断</h2><div class="kv"><span>供应商</span><span>${escapeHtml(state.aiStatus?.provider || "未配置")}</span><span>模型</span><span>${escapeHtml(state.aiStatus?.model || "规则降级")}</span><span>原则</span><span>结构化输出 + Schema 校验 + 失败降级</span></div><p class="muted">模型失败时不会伪装为模型结论，历史记录保留错误码。</p></article>
     </section>
     <div class="section-head"><h2>AI 评审迭代</h2><span class="muted">${aiHistory.length} 条最近记录</span></div>

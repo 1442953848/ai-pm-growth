@@ -3,6 +3,21 @@
 All notable changes are documented here. The format follows Keep a Changelog
 and the project follows Semantic Versioning once a public release is created.
 
+## [0.1.3] - 2026-12-06
+
+### Changed
+
+- Updated safety and evaluation guidance to combine static evals, production
+  monitoring, and adversarial auditing.
+- Reinforced per-metric hard gates so an improved average score cannot hide a
+  regression in a critical metric.
+- Added AI-generated-code security review, supply-chain scanning, and human
+  review requirements to the release checklist.
+- Updated the technology radar with Adopt/Trial/Assess decisions for current
+  official evaluation and API changes.
+- Added repeatable monthly source checking, offline curriculum building, and a
+  single curriculum regression command.
+
 ## [0.1.2] - 2026-11-30
 
 ### Added

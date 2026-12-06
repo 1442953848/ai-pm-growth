@@ -154,6 +154,8 @@ playwright install chromium
 python scripts/ui_smoke.py
 ```
 
+浏览器回归默认跳过外部行业源实时刷新，避免第三方网络波动让产品测试随机失败；需要验证实时来源时显式设置 `$env:SKIP_LIVE_INTEL="0"`。
+
 当前基线：`35` 项服务与接口测试、`44` 项 Lab 测试全部通过，浏览器覆盖桌面和移动端。
 
 ## 项目结构
@@ -167,6 +169,7 @@ db.py                SQLite schema 与幂等迁移
 data/                本地数据库与证据附件（默认不进入 Git）
 static/              单页应用与公开作品集
 content/             24 周课程、实例、项目模板和来源
+content/library/教材在线版.html  可离线打开的非认证教材
 scripts/ui_smoke.py  浏览器端完整回归
 deploy/              Windows、备份与公网访问说明
 docs/                架构、产品设计、自托管与路线图

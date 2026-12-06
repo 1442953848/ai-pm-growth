@@ -45,6 +45,7 @@ from db import (
     load_diagnostic,
     load_project_templates,
     load_skills,
+    load_version_info,
 )
 from intel import (
     intel_snapshot,
@@ -61,7 +62,7 @@ ROOT = Path(__file__).resolve().parent
 STATIC = ROOT / "static"
 SOURCE_REGISTRY = ROOT / "content" / "source_registry.json"
 TEACHING_ROOT = ROOT / "content" / "library"
-APP_VERSION = "0.1.2"
+APP_VERSION = "0.1.3"
 MAX_ARTIFACT_BYTES = 2_000_000
 ARTIFACT_MIME_TYPES = {
     ".md": "text/markdown",
@@ -3113,8 +3114,10 @@ def build_app(
         sources = []
         if SOURCE_REGISTRY.exists():
             sources = json.loads(SOURCE_REGISTRY.read_text(encoding="utf-8"))
+        version_info = load_version_info()
         return {
-            "curriculum_version": load_curriculum()["version"],
+            "curriculum_version": version_info["curriculum_version"],
+            "content_review_date": version_info["content_review_date"],
             "skills": load_skills(),
             "sources": sources,
             "product_version": APP_VERSION,
